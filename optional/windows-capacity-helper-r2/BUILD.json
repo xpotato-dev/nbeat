@@ -1,0 +1,108 @@
+{
+  "schema": "hub.optional-preview.helper-build-reference.v1",
+  "variant": "nbeat-capacity-win-x64-net48-roslyn412-r2",
+  "source": {
+    "sourceRevision": "73fda98422f90c98a3a0b0005aea78d9291d370e",
+    "sourceFile": "apps/local-hub/optional-tools/HubOptionalRead.cs",
+    "sourceSha256": "cf059b6b1b95856372591b6d735e2bcbd8add6f167d7bfb9bf58a74a0095132c",
+    "originScope": "Earlier independently reviewed exact Git source; no old repository history included",
+    "nbeatRevision": "a48bd30f610e404baf4b96af9b73118c50c93278",
+    "nbeatSha256": "5350c1f253ec4ac3bf6406cfb54249688d17956df3aa28a37a3ca27069098f98"
+  },
+  "previousUnreproducedHelperSha256": "9e77fd25d2ac5254001b68b66f7c463a173389330f05c5ff86bc2c93cbab9000",
+  "file": "HubOptionalRead.exe",
+  "sha256": "0fe4eb614eba988d82e55e9d67a92409be7120610e16dc3ed5202f7370bc7772",
+  "size": 13312,
+  "format": "PE32+ AMD64 managed .NET Framework 4.8",
+  "signed": false,
+  "published": false,
+  "adoptedByHub": false,
+  "buildCompiler": {
+    "package": "Microsoft.Net.Compilers.Toolset",
+    "packageVersion": "4.12.0",
+    "cscVersion": "4.12.0-3.24572.7 (dfa7fc6b)",
+    "entry": "tasks/net472/csc.exe",
+    "authenticodeObserved": "Valid Microsoft .NET publisher"
+  },
+  "frameworkReferencePackage": {
+    "package": "Microsoft.NETFramework.ReferenceAssemblies.net48",
+    "version": "1.0.3"
+  },
+  "officialNugetPackages": [
+    {
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.compilers.toolset/4.12.0/microsoft.net.compilers.toolset.4.12.0.nupkg",
+      "name": "compiler.nupkg",
+      "sha512": "1BZRdR4ED6zF4oP56DBOpWTBMTRMu7mMJNt2pUXWAHenbun+KH9YBTZ85wpzAvQqG57Sx1cin7mGPT82rAAEZQ==",
+      "registryDigestHeader": "1BZRdR4ED6zF4oP56DBOpWTBMTRMu7mMJNt2pUXWAHenbun+KH9YBTZ85wpzAvQqG57Sx1cin7mGPT82rAAEZQ==",
+      "sha256": "fe24ef31a6ffcb7c49383d2fd362763dee291ad9b9d98cc0c19ef80203b99ebc",
+      "size": 21775071
+    },
+    {
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg",
+      "name": "reference.nupkg",
+      "sha512": "XWKgyeNadNcTQaIVvQB8BrdCNrEar6fo/de1OdQRZ9HFy0jcBSaM8IV5q64ZampsSnC8AlTsACaGZUuoFw41RA==",
+      "registryDigestHeader": "XWKgyeNadNcTQaIVvQB8BrdCNrEar6fo/de1OdQRZ9HFy0jcBSaM8IV5q64ZampsSnC8AlTsACaGZUuoFw41RA==",
+      "sha256": "8a7e348538e7eb91351696911689f49e3d4f63f8bab517432bbe159b8b1104a2",
+      "size": 20997929
+    }
+  ],
+  "selectedFiles": [
+    {
+      "path": "sdk/compiler/tasks/net472/csc.exe",
+      "size": 60184,
+      "sha256": "48fc3f6dbd905197a6c46b46ce02e230bae2b2862eec59879b62553797999b85"
+    },
+    {
+      "path": "sdk/reference/build/.NETFramework/v4.8/mscorlib.dll",
+      "size": 2731056,
+      "sha256": "6b35530467b914b0b195146ca1d1485ddd219afaad6461103f16f54e952f75a9"
+    },
+    {
+      "path": "sdk/reference/build/.NETFramework/v4.8/System.dll",
+      "size": 1477168,
+      "sha256": "2fe343569f794f2ca92ee14a41875571a9f21bf92637b8f8ee86306534209cca"
+    },
+    {
+      "path": "sdk/reference/build/.NETFramework/v4.8/System.Core.dll",
+      "size": 256560,
+      "sha256": "94a1fc97eb0d36f13acd209bb7207da504c8be10caf7e5096b2c46e671dc6fe2"
+    },
+    {
+      "path": "sdk/reference/build/.NETFramework/v4.8/System.Security.dll",
+      "size": 73264,
+      "sha256": "c867ee14fef732c5803c67a5a00797ef62080b29ce71f6fb14e1af325c8d2a3d"
+    },
+    {
+      "path": "helpers/preview-73fda984/HubOptionalRead.cs",
+      "size": 9476,
+      "sha256": "cf059b6b1b95856372591b6d735e2bcbd8add6f167d7bfb9bf58a74a0095132c"
+    }
+  ],
+  "flags": [
+    "/nologo",
+    "/noconfig",
+    "/nostdlib+",
+    "/deterministic+",
+    "/platform:x64",
+    "/target:exe",
+    "/debug-",
+    "/optimize+",
+    "/langversion:7.3",
+    "/utf8output",
+    "/codepage:65001",
+    "/define:PRIVATE_NBEAT_CAPACITY",
+    "/pathmap:<absolute source dir>=/_/source",
+    "/reference:<pinned-metadata>/mscorlib.dll,System.dll,System.Core.dll,System.Security.dll"
+  ],
+  "license": {
+    "spdx": "Apache-2.0",
+    "licenseSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "noticeSha256": "cd75a57da17126098be0c654cb921b95213a2765bfaa04a630812063c5509c8a"
+  },
+  "limitations": [
+    "Two manual builds and two build-script invocations in different absolute directories on one Windows x64 host, including normal inbox Windows PowerShell, all matched. No cross-host reproducibility claim.",
+    "Compiler and reference packages match official TLS NuGet blob SHA512 headers and are hash-pinned; CMS CheckSignature(true) on both reported Microsoft signer; this is not a full NuGet package signature/trust validation.",
+    "Old binary provenance was not retroactively asserted. Old and new Hub pins must not be interchangeable.",
+    "Actual quota-configured host remains unverified; standard Windows installer should not require optional helper."
+  ]
+}

@@ -1,0 +1,6 @@
+HubOptionalRead.cs -text whitespace=cr-at-eol
+build-preview.ps1 -text whitespace=cr-at-eol,-blank-at-eof
+BUILD.json -text whitespace=cr-at-eol
+LICENSE -text whitespace=cr-at-eol
+NOTICE -text whitespace=cr-at-eol
+README.md text eol=lf

@@ -24,6 +24,10 @@ Go の import 先は `github.com/xpotato-dev/nbeat`、CLI 名は `nbeat` です�
 
 外部Goモジュールへの依存はありません。`go test -mod=readonly ./...` で検証できます。
 
+## 任意の Windows 補助プログラム
+
+Xpotato Hub の容量取得プレビュー用の[任意補助プログラム](optional/windows-capacity-helper-r2/)について、再現用のソースとビルド手順を提供しています。通常の nbeat の利用やビルドには不要です。
+
 ## ライセンス
 
 [Apache License 2.0](LICENSE) · [著作権表示](NOTICE)
